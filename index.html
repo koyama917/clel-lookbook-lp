@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>CLEL New Season Lookbook</title>
+  <meta name="description" content="CLEL New Season Lookbook。広告からZOZOTOWN商品ページへ送客するLP。">
+
+  <!-- GA4を使う場合は、下の G-XXXXXXXXXX を測定IDに差し替えてください -->
+  <!--
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+  -->
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #eee8df;
+      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Yu Gothic", YuGothic, Arial, sans-serif;
+      color: #222;
+    }
+
+    .lp {
+      width: 100%;
+      max-width: 1080px;
+      margin: 0 auto;
+      background: #fff;
+      box-shadow: 0 20px 80px rgba(0,0,0,.08);
+    }
+
+    .lp img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .fixed-cta {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 10;
+      padding: 12px 16px;
+      background: rgba(255,255,255,.88);
+      backdrop-filter: blur(12px);
+      border-top: 1px solid rgba(0,0,0,.08);
+      text-align: center;
+    }
+
+    .fixed-cta a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: min(92vw, 440px);
+      height: 54px;
+      border-radius: 999px;
+      background: #171717;
+      color: #fff;
+      text-decoration: none;
+      font-weight: 700;
+      letter-spacing: .04em;
+    }
+
+    .fixed-cta a::after {
+      content: "›";
+      margin-left: 12px;
+      font-size: 22px;
+      line-height: 1;
+    }
+
+    .note {
+      padding: 18px 16px 88px;
+      text-align: center;
+      font-size: 11px;
+      color: #777;
+      background: #fff;
+    }
+
+    @media (min-width: 900px) {
+      .fixed-cta {
+        padding: 16px;
+      }
+
+      .fixed-cta a {
+        height: 58px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="lp">
+    <img src="./clel_lp_visual.png" alt="CLEL New Season Lookbook">
+    <div class="note">※外部サイトへ移動します</div>
+  </main>
+
+  <div class="fixed-cta">
+    <!-- 下記URLを実際のZOZO商品ページURLに差し替えてください -->
+    <a href="https://zozo.jp/" target="_blank" rel="noopener" onclick="trackZozoClick()">
+      ZOZOTOWNで見る
+    </a>
+  </div>
+
+  <script>
+    function trackZozoClick() {
+      if (typeof gtag === "function") {
+        gtag("event", "click_zozo", {
+          event_category: "lp",
+          event_label: "clel_new_season_lookbook"
+        });
+      }
+    }
+  </script>
+</body>
+</html>
